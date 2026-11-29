@@ -1,0 +1,20 @@
+/* OBEDS Login & Register Pages */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.login-card {
+    background-color: #F8FAFC;
+    border: 1px solid #dbeafe;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(29, 53, 87, 0.12);
+}
+
+/* Input focus styling */
+.login-card input:focus {
+    outline: none;
+    border-color: #38BDF8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}

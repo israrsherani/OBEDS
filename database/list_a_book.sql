@@ -1,0 +1,14 @@
+-- OBEDS List-a-book feature
+-- The following columns have already been added
+-- to the shared obeds-db.books table.
+-- Do not execute the ALTER TABLE query again.
+--
+-- Added columns:
+-- author
+-- isbn
+-- category
+-- book_condition
+-- listing_type
+-- description
+-- cover_image
+-- created_at
