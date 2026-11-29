@@ -33,5 +33,4 @@ OBEDS is a web-based platform that allows students to list, search, exchange, an
    http://localhost/OBEDS/
 
 ## Project Status
-Core features have been implemented.
-Final integration testing is pending.
+Completed
