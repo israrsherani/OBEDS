@@ -18,7 +18,6 @@ OBEDS is a web-based platform that allows students to list, search, exchange, an
 - CSS
 - PHP
 - MySQL
-- JavaScript
 - XAMPP
 - phpMyAdmin
 
